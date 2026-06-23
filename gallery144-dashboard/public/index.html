@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Gallery144 · Daily Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main id="app">
+      <header class="topbar">
+        <div class="brand">Gallery<span>144</span></div>
+        <div class="topbar-right">
+          <span id="source" class="source-pill" title="Data source"></span>
+          <span id="asof" class="asof"></span>
+        </div>
+      </header>
+
+      <section class="northstar" id="northStarCard">
+        <div class="northstar-label">⭐ North Star</div>
+        <h1 id="northStar" title="Click to edit">…</h1>
+      </section>
+
+      <div id="notice" class="notice hidden"></div>
+
+      <section class="levelbar">
+        <div class="level-badge"><span id="levelNum">1</span></div>
+        <div class="level-meta">
+          <div class="level-name" id="levelName">Solo Operator</div>
+          <div class="xp-track"><div class="xp-fill" id="xpFill"></div></div>
+          <div class="xp-text" id="xpText"></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2 class="block-title">🔥 Daily Engine <span>— the bit you control</span></h2>
+        <div class="grid" id="daily"></div>
+      </section>
+
+      <section class="block">
+        <h2 class="block-title">💰 The Numbers <span>— live from your books</span></h2>
+        <div class="grid" id="money"></div>
+      </section>
+
+      <section class="block">
+        <h2 class="block-title">🔓 Dreams to Unlock <span>— what it's all for</span></h2>
+        <div class="grid" id="dreams"></div>
+      </section>
+
+      <section class="block">
+        <h2 class="block-title">🧱 Quest Log <span>— build the gallery</span></h2>
+        <div class="grid" id="quest"></div>
+      </section>
+
+      <footer class="prompt" id="prompt"></footer>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

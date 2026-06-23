@@ -1,0 +1,148 @@
+{
+  "northStar": "Build Gallery144 into a gallery that funds New York 2027",
+  "currency": "AUD",
+  "financialYearStartMonth": 7,
+  "dailyPrompts": [
+    "Play long-term games with long-term people. — Naval",
+    "What did I build today, not just do?",
+    "The system is more important than any single goal. — Tim Ferriss",
+    "Specific knowledge + leverage. Pick your one thing.",
+    "Focus on being productive instead of busy. — Tim Ferriss",
+    "Seek wealth, not money or status. — Naval",
+    "A fit body, a calm mind, a house full of love. These can't be bought.",
+    "Inputs you control, outputs will follow.",
+    "What would this look like if it were easy? — Tim Ferriss",
+    "Earn with your mind, not your time. — Naval"
+  ],
+  "levels": [
+    { "level": 1, "name": "Solo Operator", "xp": 0 },
+    { "level": 2, "name": "Getting Traction", "xp": 150 },
+    { "level": 3, "name": "On the Map", "xp": 400 },
+    { "level": 4, "name": "Building a Team", "xp": 800 },
+    { "level": 5, "name": "Established Gallery", "xp": 1500 }
+  ],
+  "goals": [
+    {
+      "id": "post-a-day",
+      "title": "1 Post a Day",
+      "type": "streak_daily",
+      "category": "daily",
+      "color": "yellow",
+      "xpPerCheckin": 5,
+      "description": "Show up online, every single day. Tap to log today."
+    },
+    {
+      "id": "sale-a-week",
+      "title": "1 Sale a Week",
+      "type": "streak_weekly",
+      "category": "daily",
+      "color": "yellow",
+      "metricKey": "salesThisWeekCount",
+      "threshold": 1,
+      "xpPerWeek": 20,
+      "description": "At least one sale every week. Auto-detected from Xero, or tap to log."
+    },
+    {
+      "id": "30k-month",
+      "title": "$30k Sales in One Month",
+      "type": "metric_target",
+      "category": "outcome",
+      "color": "yellow",
+      "metricKey": "revenueThisMonth",
+      "target": 30000,
+      "money": true,
+      "xp": 150,
+      "description": "A single month over $30k in sales."
+    },
+    {
+      "id": "rent-jan-2026",
+      "title": "Rent Funded — Jan 2026",
+      "type": "metric_target",
+      "category": "leverage",
+      "color": "yellow",
+      "metricKey": "cashBalance",
+      "target": 3500,
+      "money": true,
+      "deadline": "2026-01-31",
+      "xp": 50,
+      "description": "Cash in the bank to cover January rent. Edit the target to your real rent."
+    },
+    {
+      "id": "10-exhibition-streak",
+      "title": "10 Exhibition Streak",
+      "type": "counter",
+      "category": "outcome",
+      "color": "yellow",
+      "target": 10,
+      "xp": 200,
+      "description": "Ten exhibitions delivered back to back. Tap + after each one."
+    },
+    {
+      "id": "media-feature",
+      "title": "Gallery Feature in Media",
+      "type": "milestone",
+      "category": "outcome",
+      "color": "yellow",
+      "xp": 100,
+      "description": "Get Gallery144 featured in a media article."
+    },
+    {
+      "id": "sold-out",
+      "title": "Sold Out Exhibition",
+      "type": "milestone",
+      "category": "outcome",
+      "color": "yellow",
+      "xp": 150,
+      "description": "Every work in a show sold."
+    },
+    {
+      "id": "exec-assistant",
+      "title": "Hire an Executive Assistant",
+      "type": "milestone",
+      "category": "leverage",
+      "color": "yellow",
+      "xp": 120,
+      "description": "Buy back your time — the highest-leverage hire."
+    },
+    {
+      "id": "john-aslanidis",
+      "title": "John Aslanidis Exhibition",
+      "type": "milestone",
+      "category": "build",
+      "color": "yellow",
+      "xp": 120,
+      "description": "Stage the John Aslanidis show."
+    },
+    {
+      "id": "sydney-contemporary-2027",
+      "title": "Sydney Contemporary 2027",
+      "type": "milestone",
+      "category": "build",
+      "color": "blue",
+      "xp": 200,
+      "description": "Exhibit at Sydney Contemporary 2027."
+    },
+    {
+      "id": "new-york",
+      "title": "New York",
+      "type": "unlock",
+      "category": "dream",
+      "color": "green",
+      "fundingMetricKey": "netProfitFYTD",
+      "cost": 15000,
+      "money": true,
+      "description": "The big one. Unlocks once the gallery has earned enough to fund the trip."
+    },
+    {
+      "id": "shyonnu-retreat-2027",
+      "title": "Shyonnu Retreat 2027",
+      "type": "unlock",
+      "category": "dream",
+      "color": "green",
+      "fundingMetricKey": "netProfitFYTD",
+      "cost": 8000,
+      "money": true,
+      "description": "A retreat to recharge. Unlocks when the gallery can pay for it."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "gallery144-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A gamified, daily-glance goals dashboard for Gallery144 — streaks, live Xero numbers, and unlockable dreams.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "xero:verify": "node scripts/verify-xero.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
